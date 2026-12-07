@@ -257,6 +257,26 @@
       border: 1px solid var(--line); background: #fff;
       font-size: 24px; cursor: pointer;
     }
+    .visual__photo {
+  container-type: normal !important;
+  flex: 1;
+  min-height: 420px;
+  overflow: hidden;
+  position: relative;
+  background: #e6e9ef;
+}
+.visual__photo img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  aspect-ratio: auto !important;
+  transform: none !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: 42% 20% !important;
+}
   </style>
 </head>
 <body>
